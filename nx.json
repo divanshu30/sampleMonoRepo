@@ -66,6 +66,9 @@
     }
   },
   "generators": {
+    "@nx/react:app": {
+      "directory": "apps"
+    },
     "@nx/react": {
       "application": {
         "babel": true,
@@ -78,7 +81,8 @@
       },
       "library": {
         "style": "tailwind",
-        "linter": "eslint"
+        "linter": "eslint",
+        "unitTestRunner": "none"
       }
     }
   }

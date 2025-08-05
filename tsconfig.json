@@ -4,7 +4,13 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/monoTest2"
+      "path": "./apps/main-app"
+    },
+    {
+      "path": "./apps/admin-app"
+    },
+    {
+      "path": "./ui"
     }
   ]
 }
