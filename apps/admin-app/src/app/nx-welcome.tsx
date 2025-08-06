@@ -1,3 +1,5 @@
+import { Sidebar } from "@mono-test2/ui";
+
 /*
  * * * * * * * * * * * * * * * * * * * * * * * * * * * *
  This is a starter component and can be deleted.
@@ -428,7 +430,7 @@ export function NxWelcome({ title }: { title: string }) {
         }}
       />
       <div className="wrapper">
-      
+<Sidebar/>
         <div className="container">
           <div id="welcome">
             <h1>
